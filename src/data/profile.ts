@@ -19,6 +19,7 @@ export type Profile = {
 export const profile: Profile = {
   name: "re2300",
   bio: "바이브코딩 배우는 중",
+  image: "/profile.jpg",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com/re2300", icon: "github" },
     { id: "blog", title: "기술 블로그", url: "https://velog.io", icon: "blog" },
