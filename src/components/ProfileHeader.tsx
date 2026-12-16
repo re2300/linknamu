@@ -8,18 +8,18 @@ type Props = {
 
 export default function ProfileHeader({ name, bio, image }: Props) {
   return (
-    <section className="mt-4 flex flex-col items-center text-center">
-      <div className="relative h-28 w-28 overflow-hidden rounded-full ring-4 ring-white shadow-md dark:ring-gray-800 sm:h-32 sm:w-32">
+    <section className="mt-6 flex flex-col items-center text-center">
+      <div className="relative h-24 w-24 overflow-hidden rounded-full ring-1 ring-zinc-200 ring-offset-4 ring-offset-zinc-50 dark:ring-zinc-700 dark:ring-offset-zinc-950">
         {image ? (
-          <Image src={image} alt={`${name} 프로필 사진`} fill sizes="128px" className="object-cover" priority />
+          <Image src={image} alt={`${name} 프로필 사진`} fill sizes="96px" className="object-cover" priority />
         ) : (
-          <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-emerald-400 to-teal-600 text-4xl font-bold text-white">
+          <div className="flex h-full w-full items-center justify-center bg-emerald-600 text-3xl font-semibold text-white">
             {name.charAt(0)}
           </div>
         )}
       </div>
-      <h1 className="mt-4 text-xl font-bold sm:text-2xl">{name}</h1>
-      <p className="mt-1 text-sm text-gray-600 dark:text-gray-400 sm:text-base">{bio}</p>
+      <h1 className="mt-5 text-xl font-semibold tracking-tight">{name}</h1>
+      <p className="mt-1.5 text-sm text-zinc-500 dark:text-zinc-400">{bio}</p>
     </section>
   );
 }

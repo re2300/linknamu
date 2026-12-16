@@ -11,14 +11,14 @@ export default async function Home() {
   const counts = await getClickCounts();
 
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-12 pt-6 sm:max-w-lg">
+    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-5 pb-10 pt-5">
       <div className="flex justify-end">
         <ThemeToggle />
       </div>
 
       <ProfileHeader name={profile.name} bio={profile.bio} image={profile.image} />
 
-      <ul className="mt-8 flex flex-col gap-3">
+      <ul className="mt-9 flex flex-col gap-2.5">
         {profile.links.map((link) => (
           <li key={link.id}>
             <LinkCard link={link} initialCount={counts ? counts[link.id] ?? 0 : undefined} />
@@ -26,8 +26,8 @@ export default async function Home() {
         ))}
       </ul>
 
-      <footer className="mt-auto pt-12 text-center text-xs text-gray-400 dark:text-gray-500">
-        🌳 링크나무
+      <footer className="mt-auto pt-12 text-center text-xs tracking-wide text-zinc-400 dark:text-zinc-600">
+        링크나무
       </footer>
     </main>
   );

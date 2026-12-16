@@ -1,8 +1,11 @@
+export type IconName = "github" | "blog" | "instagram" | "youtube" | "link";
+
 export type LinkItem = {
   id: string;
   title: string;
   url: string;
-  icon?: string;
+  /** 카드 왼쪽에 표시할 아이콘. 없으면 기본 링크 아이콘을 씁니다. */
+  icon?: IconName;
 };
 
 export type Profile = {
@@ -17,9 +20,9 @@ export const profile: Profile = {
   name: "김클로",
   bio: "세계 최강 바이브코더",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com", icon: "💻" },
-    { id: "blog", title: "기술 블로그", url: "https://velog.io", icon: "✍️" },
-    { id: "instagram", title: "Instagram", url: "https://instagram.com", icon: "📸" },
-    { id: "youtube", title: "YouTube", url: "https://youtube.com", icon: "▶️" },
+    { id: "github", title: "GitHub", url: "https://github.com", icon: "github" },
+    { id: "blog", title: "기술 블로그", url: "https://velog.io", icon: "blog" },
+    { id: "instagram", title: "Instagram", url: "https://instagram.com", icon: "instagram" },
+    { id: "youtube", title: "YouTube", url: "https://youtube.com", icon: "youtube" },
   ],
 };
