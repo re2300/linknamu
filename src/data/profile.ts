@@ -17,10 +17,10 @@ export type Profile = {
 };
 
 export const profile: Profile = {
-  name: "김클로",
+  name: "re2300",
   bio: "세계 최강 바이브코더",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com", icon: "github" },
+    { id: "github", title: "GitHub", url: "https://github.com/re2300", icon: "github" },
     { id: "blog", title: "기술 블로그", url: "https://velog.io", icon: "blog" },
     { id: "instagram", title: "Instagram", url: "https://instagram.com", icon: "instagram" },
     { id: "youtube", title: "YouTube", url: "https://youtube.com", icon: "youtube" },
